@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="https://vercel.app|%20Tashkent,%20Uzbekistan&descAlignY=60&descSize=18" width="100%" />
-</div>
+
 
 <div align="center">
   <img src="https://demolab.com!+👋;Frontend+Dasturchiman+💻;Zamonaviy+va+tezkor+saytlar+yarataman+🚀;Toshkent%2C+O%CA%BBzbekiston+🇺🇿" alt="Typing SVG" />
