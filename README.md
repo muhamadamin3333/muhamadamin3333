@@ -1,50 +1,14 @@
+# Hi there, I'm Muhamadamin 👋
 
+I am a passionate **Software Developer** focused on building clean, efficient, and scalable IT solutions. I enjoy solving complex problems and continuously learning new technologies.
 
-<div align="center">
-  <img src="https://demolab.com!+👋;Frontend+Dasturchiman+💻;Zamonaviy+va+tezkor+saytlar+yarataman+🚀;Toshkent%2C+O%CA%BBzbekiston+🇺🇿" alt="Typing SVG" />
-</div>
+## 💻 Tech Stack & Skills
+- **Languages:** Python, JavaScript, TypeScript, C++
+- **Frontend:** HTML, CSS, React, Next.js
+- **Backend:** Node.js, Django, FastAPI
+- **Databases:** PostgreSQL, MongoDB, Redis
+- **Tools & DevOps:** Git, Docker, Linux
 
-<br/>
-
-### 🚀 Men haqimda
-
-```javascript
-const muhammadamin = {
-    ism: "Muhammadamin",
-    kasb: "Frontend Developer",
-    manzil: "Toshkent, O'zbekiston 🇺🇿",
-    texnologiyalar: ["HTML5", "CSS3", "JavaScript", "Git", "GitHub"],
-    maqsad: "Har qanday qurilmaga moslashuvchan, chiroyli va tezkor veb-saytlar yaratish ✨"
-};
-```
-
----
-
-### 🛠 Texnologiyalar va Qurollar
-
-<div align="center">
-  <img src="https://skillicons.dev" alt="My Skills" />
-</div>
-
----
-
-### 📊 GitHub Faollik va Statistika
-
-<div align="center">
-  <img src="https://vercel.app" height="175" alt="GitHub Stats" />
-  <img src="https://vercel.app" height="175" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com" alt="Profile Views" />
-</div>
-
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+## 🚀 Featured Projects
+- **Personal Portfolio Website** — A modern, responsive web application built to showcase IT projects and technical skills.
+- **Task Management API** — A RESTful backend service designed for efficient daily task tracking and data organization.
